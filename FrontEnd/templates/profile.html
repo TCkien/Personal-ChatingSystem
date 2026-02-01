@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Profile</h2>
+    <p><b>Username:</b> {{ username }}</p>
+    <p><b>Display Name:</b> {{ user.displayName }}</p>
+    <p><b>Email:</b> {{ user.email }}</p>
+
+    <input id="newName" placeholder="New Display Name">
+    <button onclick="updateName('{{ username }}')">Update Name</button>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
